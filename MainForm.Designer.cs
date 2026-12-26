@@ -13,7 +13,7 @@ partial class MainForm
 
     protected override void Dispose(bool disposing)
     {
-        if (disposing) { components?.Dispose(); menuLogo.Image?.Dispose(); }
+        if (disposing) { components?.Dispose(); menuLogo?.Image?.Dispose(); }
         base.Dispose(disposing);
     }
 
@@ -57,7 +57,7 @@ partial class MainForm
         menuPanel.Name = "menuPanel";
         menuPanel.Size = new Size(1008, 844);
         menuPanel.TabIndex = 0;
-        menuPanel.Paint += menuPanel_Paint;
+        
         // 
         // menuLogo
         // 
@@ -81,7 +81,7 @@ partial class MainForm
         memoryButton.Size = new Size(248, 42);
         memoryButton.TabIndex = 2;
         memoryButton.Text = "ИГРА НА ПАМЯТЬ";
-        memoryButton.Click += memoryButton_Click;
+       
         // 
         // reflexButton
         // 
@@ -93,7 +93,7 @@ partial class MainForm
         reflexButton.Size = new Size(248, 44);
         reflexButton.TabIndex = 3;
         reflexButton.Text = "ИГРА НА СКОРОСТЬ РЕАКЦИИ";
-        reflexButton.Click += reflexButton_Click;
+        
         // 
         // resultsButton
         // 
